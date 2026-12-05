@@ -27,8 +27,7 @@
 <!-- ======================= HEADER ======================= -->
 <header class="top" id="top">
   <a class="mark" href="#main" aria-label="Arkansas Voter Integrity Initiative, home">
-    <span class="mark__sym" aria-hidden="true">AVII</span>
-    <span class="mark__txt">Arkansas Voter<br>Integrity Initiative<small>Independent non-profit</small></span>
+    <span class="logo-plate logo-plate--nav"><img src="assets/img/avii-logo.png" alt="Arkansas Voter Integrity Initiative, Inc." width="650" height="150"></span>
   </a>
   <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav class="nav" id="nav" aria-label="Primary">
@@ -83,7 +82,7 @@
   <!-- Foreground plane -->
   <div class="plane fore">
     <div class="geo" aria-hidden="true"><i class="h h1"></i><i class="v v1"></i></div>
-    <p class="kicker mono">Arkansas Voter Integrity Initiative, Inc.</p>
+    <p class="hero__logo"><span class="logo-plate logo-plate--hero"><img src="assets/img/avii-logo.png" alt="Arkansas Voter Integrity Initiative, Inc." width="650" height="150"></span></p>
     <h1 class="title" id="hero-title">
       <span class="ln"><span>Arkansas</span></span>
       <span class="ln"><span>Voter <em>Integrity</em></span></span>
@@ -97,10 +96,16 @@
       <a class="btn btn--solid" href="#initiative">Explore the Initiative <svg viewBox="0 0 14 14" fill="none" stroke="currentColor"><path d="M1 7h12M8 2l5 5-5 5"/></svg></a>
       <a class="btn" href="#knowledge">Browse Resources <svg viewBox="0 0 14 14" fill="none" stroke="currentColor"><path d="M1 7h12M8 2l5 5-5 5"/></svg></a>
     </div>
-    <a class="hero__book" href="#book" aria-label="Our new book, DUPED">
-      <div class="cover cover--sm" aria-hidden="true"><div class="cover__face"><span class="cover__star">★</span><b>DUPED</b><span class="cover__star">★</span><small>How America Was Sold a Lie About Voting Machines, and How to Restore Trust in Our Republic’s Elections</small><em>Colonel Conrad Reynolds<br>(U.S. Army, Retired) and Will Huff</em></div></div>
-      <span class="hero__book-txt"><span class="mono">New book · Out now</span><b>DUPED</b><span>By our CEO, Col. Conrad Reynolds, and Will Huff</span></span>
-    </a>
+    <aside class="hero__book" aria-label="Our book">
+      <a class="hero__book-cover" href="#book"><img src="assets/img/duped-cover.jpg" alt="Cover of DUPED: How America Was Sold a Lie About Voting Machines, by Colonel Conrad Reynolds (U.S. Army, Retired) and Will Huff" width="695" height="1000"></a>
+      <div class="hero__book-txt">
+        <span class="mono">Our new book · Out now</span>
+        <b>DUPED</b>
+        <span class="hero__book-sub">How America Was Sold a Lie About Voting Machines, and How to Restore Trust in Our Republic’s Elections</span>
+        <span class="hero__book-by">By our CEO, Col. Conrad Reynolds, and Will Huff</span>
+        <span class="hero__book-act"><a class="btn btn--red" href="https://www.amazon.com/dp/B0HMZDRYMP?tag=willhuff-20" rel="noopener sponsored" target="_blank">Get the book <svg viewBox="0 0 14 14" fill="none" stroke="currentColor"><path d="M3 11L11 3M5 3h6v6"/></svg></a><a class="hero__book-more" href="#book">About the book</a></span>
+      </div>
+    </aside>
   </div>
 
   <div class="hero__meta mono">
@@ -113,7 +118,7 @@
 <!-- ======================= THE BOOK ======================= -->
 <section class="book" id="book" aria-labelledby="book-title">
   <div class="wrap book__in">
-    <div class="book__art rv"><div class="cover" aria-hidden="true"><div class="cover__face"><span class="cover__star">★</span><b>DUPED</b><span class="cover__star">★</span><small>How America Was Sold a Lie About Voting Machines, and How to Restore Trust in Our Republic’s Elections</small><em>Colonel Conrad Reynolds<br>(U.S. Army, Retired) and Will Huff</em></div></div></div>
+    <figure class="book__art rv"><img src="assets/img/duped-cover.jpg" alt="Cover of DUPED by Colonel Conrad Reynolds (U.S. Army, Retired) and Will Huff" width="695" height="1000" loading="lazy"></figure>
     <div class="book__copy">
       <p class="mono book__kicker rv">Our new book · Out now</p>
       <h2 class="book__title rv rv-d1" id="book-title">DUPED</h2>
@@ -260,9 +265,9 @@
       <div class="rv"><span class="tag tag--proposal">Legislative proposal</span></div>
       <div class="ladder__track m-rail">
         <div class="rung done rv"><span class="mono">Step 01</span><h4>Drafted</h4><p>We published the full text as a PDF.</p><span class="tag tag--fact">Documented</span></div>
-        <div class="rung pending rv rv-d1"><span class="mono">Step 02</span><h4>Filed as bills</h4><p>No 2023 bill matching the drafts was found. The paper-ballot law enacted that session was Act 350, a different text.</p><span class="tag tag--pending">Not found in record</span></div>
-        <div class="rung pending rv rv-d2"><span class="mono">Step 03</span><h4>Committee & vote</h4><p>Committee referral and votes, as recorded by the legislature.</p><span class="tag tag--pending">Verification pending</span></div>
-        <div class="rung pending rv rv-d3"><span class="mono">Step 04</span><h4>Enacted</h4><p>No record of enactment is presented on this site.</p><span class="tag tag--pending">Not documented</span></div>
+        <div class="rung pending rv rv-d1"><span class="mono">Step 02</span><h4>Filed as bills</h4><p>Our drafts were not filed as bills in the 2023 session. The paper-ballot law enacted that session was Act 350, a different text.</p><span class="tag tag--pending">Not found in record</span></div>
+        <div class="rung pending rv rv-d2"><span class="mono">Step 03</span><h4>Committee & vote</h4><p>When our drafts reach committee, we will post the referral and the votes as the legislature records them.</p><span class="tag tag--pending">Verification pending</span></div>
+        <div class="rung pending rv rv-d3"><span class="mono">Step 04</span><h4>Enacted</h4><p>None of our drafts has become law yet. When one does, we will list it here with its Act number.</p><span class="tag tag--pending">Not documented</span></div>
       </div>
     </div>
 
@@ -415,7 +420,10 @@
 <footer class="foot">
   <div class="wrap">
     <div class="foot__top">
-      <div class="foot__name">Arkansas Voter Integrity Initiative, Inc.</div>
+      <div class="foot__brand">
+        <span class="logo-plate logo-plate--foot"><img src="assets/img/avii-logo.png" alt="Arkansas Voter Integrity Initiative, Inc." width="650" height="150" loading="lazy"></span>
+        <p>Conway, Arkansas · Independent non-profit</p>
+      </div>
       <nav aria-label="Footer">
         <a href="about.html">The Initiative</a><a href="https://t.me/arkvii" rel="noopener">Telegram</a>
         <a href="legislation.html">Legislation</a><a href="https://www.facebook.com/Arkansasvii" rel="noopener">Facebook</a>
