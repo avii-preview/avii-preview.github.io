@@ -881,3 +881,31 @@ a{color:inherit}
   .book__art{width:min(220px,66%);margin-inline:auto;transform:none}
 }
 @media (prefers-reduced-motion:reduce){.hero__book,.hero__logo{opacity:1;transform:none;transition:none}.book__art,.hero__book-cover{transition:none}}
+
+/* ===== Refinamento cinematográfico (05/12/2026) ===== */
+/* Tipografia: itálico só no acento do título principal, em citações e em títulos de obras */
+.ch-title em,.reveal__copy h2 em,.phero h1 em,.block h2 em{font-style:normal}
+.ch-title em,.reveal__copy h2 em,.block h2 em{font-weight:inherit}
+.hero__book-sub{font-style:normal;font-family:var(--sans);font-size:13.5px;line-height:1.5}
+.book__sub{font-style:normal;font-weight:300;letter-spacing:-.005em}
+/* Botões: rótulo em caixa alta espaçada, mesmo sistema da prévia nacional */
+.btn{font:500 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.hero__book-act .btn{font-size:11.5px}
+/* Hero: menos ruído, profundidade só pelas placas e pela luz */
+.slab .mono{display:none}
+@media (max-width:1024px){.slabs{display:none}}
+@media (max-width:760px){.geo{display:none}.actions .btn{font-size:11.5px}}
+.logo-plate{box-shadow:0 1px 0 rgba(255,255,255,.06),0 14px 30px -18px rgba(0,0,0,.7)}
+/* Livro: volume real (bloco de páginas, lombada e luz), sem exagero */
+.book__art{position:relative;transform-style:preserve-3d;transform:perspective(1800px) rotateY(-16deg) rotateX(1.5deg);box-shadow:30px 46px 60px -34px rgba(8,19,33,.62),6px 14px 24px -12px rgba(8,19,33,.35);transition:transform 1.1s var(--ease-out)}
+.book__art:hover{transform:perspective(1800px) rotateY(-9deg) rotateX(1deg)}
+.book__art::before{content:"";position:absolute;top:.8%;bottom:.8%;right:0;width:22px;transform-origin:right center;transform:rotateY(-90deg);background:repeating-linear-gradient(90deg,#f6f2e9 0 1px,#dcd3c1 1px 2px),#ece6d9;box-shadow:inset 6px 0 10px -6px rgba(0,0,0,.35)}
+.book__art::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.34) 0,rgba(255,255,255,.14) 1.6%,rgba(0,0,0,.18) 3.4%,transparent 6%),linear-gradient(112deg,rgba(255,255,255,.13) 0,rgba(255,255,255,0) 34%,rgba(0,0,0,.14) 100%)}
+@media (max-width:760px){.book__art{transform:perspective(1400px) rotateY(-10deg)}}
+@media (prefers-reduced-motion:reduce){.book__art{transition:none}}
+/* O livro gira até a posição ao entrar na tela (único movimento próprio da seção) */
+.book__art.rv{opacity:0;transform:perspective(1800px) rotateY(-34deg) translateX(-14px);transition:opacity 1.2s var(--ease-out),transform 1.6s var(--ease-out)}
+.book__art.rv.in{opacity:1;transform:perspective(1800px) rotateY(-16deg) rotateX(1.5deg)}
+.book__art.rv.in:hover{transform:perspective(1800px) rotateY(-9deg) rotateX(1deg)}
+@media (max-width:760px){.book__art.rv.in,.book__art.rv.in:hover{transform:perspective(1400px) rotateY(-10deg)}}
+@media (prefers-reduced-motion:reduce){.book__art.rv,.book__art.rv.in{opacity:1;transform:perspective(1800px) rotateY(-16deg) rotateX(1.5deg);transition:none}}
