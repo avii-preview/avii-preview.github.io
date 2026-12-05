@@ -125,5 +125,5 @@ const DOCS = [
   ['proposal', 'Full proposed legislation', '13 draft bills with executive-summary memoranda, prepared for the 2023 Regular Session.', 'PDF · 67 pp. · 2023', 'https://arkansasvii.org/wp-content/uploads/2023/02/AVII_Full_Legislation.pdf'],
   ['position', 'Model resolution for Quorum Courts', 'A draft county resolution for hand-marked paper ballots and a hand audit of all elections.', 'PDF · 2 pp. · 2023', 'https://arkansasvii.org/wp-content/uploads/2023/04/QC-Paper-Ballots.pdf'],
   ['expert', 'Suggested principles regarding ballot marking', 'A letter to legislators from cybersecurity experts on hand-marked paper ballots.', 'PDF · 2024', 'https://arkansasvii.org/wp-content/uploads/2024/03/Suggested-Principles-Regarding-Ballot-Marking.pdf'],
-  ['history', 'Links to supporting documents', 'The organization’s index of sources it cites in support of its positions.', 'PDF · 2023', 'https://arkansasvii.org/wp-content/uploads/2023/03/AVII-Links-to-Supporting-Docs.pdf'],
+  ['history', 'Links to supporting documents', 'Our index of the sources behind our positions.', 'PDF · 2023', 'https://arkansasvii.org/wp-content/uploads/2023/03/AVII-Links-to-Supporting-Docs.pdf'],
 ];
